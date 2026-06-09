@@ -12,7 +12,6 @@ public class InsertJDBC {
 		String url="jdbc:mysql://localhost:3306/sitj2";
 		String username="root";
 		String password="pass@123";
-		
 		try {
 			Connection con= DriverManager.getConnection(url, username, password);
 			
